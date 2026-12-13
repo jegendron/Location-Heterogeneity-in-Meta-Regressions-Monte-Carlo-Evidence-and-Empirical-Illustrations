@@ -1,10 +1,10 @@
-# Efficacy-of-Location-level-Fixed-Effects-in-Experimental-Economics
+# Location-Heterogeneity-in-Meta-Regressions
 
 >Note: This repository corresponds to one of my working papers
 
 ### What the R Code Does
 - Simulates data with heterogeneity in **location**
-- Tests nine meta-regression methodologies
+- Tests seven meta-regression methodologies
 - Calculates estimator bias, MSE, power, and CI coverage
 - Generates figures summarizing results
 
